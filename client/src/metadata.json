@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Rawdat Al-Huffaz - Quran Teacher Companion",
+  "description": "A comprehensive digital notebook for Quran teachers to manage sessions, student progress, attendance, and competitions in a beautiful Islamic-themed interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
